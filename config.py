@@ -5,8 +5,8 @@ original recordings are not part of this repository.
 
 To run against the original data, copy config_local_template.py to
 config_local.py and fill in the identifier each code corresponds to in
-your own data tree. config_local.py is listed in .gitignore and is
-never published.
+your own data tree. That file stays on your own system: .gitignore
+excludes it, so it never becomes part of this repository.
 """
 try:
     from config_local import LOCAL_ID
