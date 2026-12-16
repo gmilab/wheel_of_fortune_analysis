@@ -128,7 +128,7 @@ def find_ages(subjects, override):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--ages', default=None,
-                    help='P03=15,P04=17,... if no '
+                    help='P01=AGE,P02=AGE,... if no '
                          'demographics file is found')
     args = ap.parse_args()
 
@@ -234,7 +234,7 @@ def main():
     if missing:
         print(f'  age unavailable for {len(missing)} participants: '
               f'{missing[:5]}{"..." if len(missing) > 5 else ""}')
-        print('  supply with --ages "P03=15,P04=17,..."')
+        print('  supply with --ages "P01=AGE,P02=AGE,..."')
         lines.append(f'  age unavailable for {len(missing)} participants; '
                      f'analysis skipped')
     else:
